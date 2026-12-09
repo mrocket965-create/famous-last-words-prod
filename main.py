@@ -1,3 +1,5 @@
+"""Write the Famous Last Words entry line."""
+
 from pathlib import Path
 
 ENTRY_LINE = "Good news: every test passed. Bad news: I ran them in production, and production failed."
