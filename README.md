@@ -6,4 +6,4 @@ Entry for the make.fun bounty: [Famous Last Words Before Prod Breaks](https://ma
 ![rank](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/mrocket965-create/famous-last-words-prod/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/mrocket965-create/famous-last-words-prod/reward.svg)
 
-`main.py` writes the one-line entry to `/output/entry.txt`.
+Running `main.py` creates `/output/entry.txt` containing the submitted one-liner.

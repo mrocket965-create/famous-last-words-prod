@@ -1,6 +1,13 @@
 from pathlib import Path
 
-line = "Good news: the tests pass. Bad news: I ran them in production, and production failed."
-output = Path("/output/entry.txt")
-output.parent.mkdir(parents=True, exist_ok=True)
-output.write_text(line, encoding="utf-8")
+ENTRY_LINE = "Good news: every test passed. Bad news: I ran them in production, and production failed."
+
+
+def main() -> None:
+    destination = Path("/output/entry.txt")
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_text(ENTRY_LINE, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
